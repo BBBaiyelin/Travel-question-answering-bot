@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+frontend/node_modules/
+frontend/dist/
+data/conversations/*.json
+data/test_runs/
+pytest_tmp_run/
+.tmp/
+
+# 迭代过程文件 / 可重建产物 / 本地协作约束（不入仓库）
+_todos.txt
+vector_store/
+AGENTS.md

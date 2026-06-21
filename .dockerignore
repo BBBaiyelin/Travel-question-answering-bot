@@ -1,0 +1,38 @@
+# 版本控制与 IDE
+.git
+.gitignore
+.vscode
+.idea
+
+# Python 缓存与测试产物
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+pytest_tmp_run/
+.tmp/
+pytest.ini
+
+# 虚拟环境
+.venv/
+venv/
+
+# 环境变量（绝不入镜像）
+.env
+
+# 前端源码与依赖（镜像只用预构建产物 src/web/static）
+frontend/
+
+# 运行期数据与测试运行产物
+data/test_runs/
+data/conversations/*.json
+
+# 文档与测试（运行镜像不需要）
+docs/
+tests/
+*.md
+
+# 本地模型依赖（镜像默认走 OpenAI 兼容 API）
+requirements-local-model.txt
+requirements-dev.txt

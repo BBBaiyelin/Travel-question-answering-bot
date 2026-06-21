@@ -1,0 +1,10 @@
+# 统一换行符，跨平台一致，消除 CRLF/LF 警告
+* text=auto eol=lf
+
+# 二进制文件不做换行转换
+*.png binary
+*.jpg binary
+*.svg binary
+*.ico binary
+*.woff binary
+*.woff2 binary

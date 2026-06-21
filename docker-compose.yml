@@ -1,0 +1,16 @@
+services:
+  chatbot:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      QWEN_BASE_URL: "http://host.docker.internal:8001"
+      QWEN_MODEL_NAME: "qwen2.5-7b"
+      MODEL_TIMEOUT_SECONDS: "60"
+      RAG_CONFIDENCE_THRESHOLD: "0.7"
+      TAVILY_API_KEY: "${TAVILY_API_KEY:-}"
+    volumes:
+      - ./knowledge_base:/app/knowledge_base
+      - ./vector_store:/app/vector_store
+      - ./data:/app/data
+
